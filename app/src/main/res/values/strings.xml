@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Lab9 Etudiant</string>
+    <string-array name="villes_array">
+        <item>Rabat</item>
+        <item>Casablanca</item>
+        <item>Marrakech</item>
+        <item>Fès</item>
+        <item>Tanger</item>
+        <item>Agadir</item>
+        <item>Oujda</item>
+    </string-array>
+</resources>

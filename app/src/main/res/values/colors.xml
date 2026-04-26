@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="fashion_gray">#8C8C8C</color>
+    <color name="dim_gray">#696969</color>
+    <color name="arctic_stone">#CFCFC5</color>
+    <color name="light_grey_1">#AFADAD</color>
+    <color name="light_grey_2">#C6C3BF</color>
+    <color name="light_grey_3">#E4E2DF</color>
+    <color name="brainstem_grey">#B5B5B5</color>
+    <color name="wild_dove">#8A8A8A</color>
+    <color name="rustic_gold">#BEA042</color>
+    <color name="babylon_gold">#B28D34</color>
+    <color name="boy_gold">#A07A28</color>
+    <color name="subtle_gold_1">#BEAD96</color>
+    <color name="subtle_gold_2">#B7A388</color>
+    <color name="usc_gold">#FFCC00</color>
+</resources>

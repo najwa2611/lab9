@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#E4E2DF">
+
+    <TextView
+        android:text="Gestion des Étudiants"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#BEA042"
+        android:gravity="center"
+        android:layout_marginBottom="48dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <Button
+        android:id="@+id/btnAdd"
+        android:text="Ajouter un étudiant"
+        android:backgroundTint="#BEA042"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:layout_marginBottom="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="56dp" />
+
+    <Button
+        android:id="@+id/btnList"
+        android:text="Voir la liste"
+        android:backgroundTint="#8C8C8C"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:layout_width="match_parent"
+        android:layout_height="56dp" />
+
+</LinearLayout>
